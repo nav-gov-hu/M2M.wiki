@@ -1,0 +1,21 @@
+# Regisztráció aktiválási folyamat
+
+Az alábbi leírás csak áttekintő jellegű, a szolgáltatások részletes leírása a [Swaggerhub](https://app.swaggerhub.com/apis/NAVGOVHU/m2m_common/1.1)-on, illetve a GitHub-on elérhető [dokumentációban ](https://github.com/nav-gov-hu/M2M/tree/main/docs/spec)található.
+
+A következő szekvenciadiagram bemutatja a regisztrációs folyamatot. Ennek az "aktiválási" szakasza az 1.7 lépéssel indul, és a folymaat végéig (1.18) tart.
+
+![alt](https://github.com/nav-gov-hu/M2M/blob/main/docs/wikicontent/regisztracio_aktivalasi_folyamat1.png)
+
+A regisztráció aktiválás célja, hogy a felhasználói regisztráció során a felhasználónak eljuttatott "API Key" alapján a felhasználói regisztrációt véglegesítsük, felhasználásra alkalmassá tegyük. Ennek során megtörténik egy olyan, a felhasználó személyéhez köthető **azonosítási titok (aláíró kulcs)** képzése, ami kizárólag az adott kliens programban áll rendelkezésre. A későbbiekben ez lesz használható a felhasználó nevében végzett műveletek hitelesítésére. Ennek az a célja, hogy amennyiben a felhasználó által birtokolt API Key korrumpálódna, akkor se lehessen a felhasználó nevében illegálisan fellépni.  
+
+A regisztráció aktiválása elsőre bonyolult folyamatnak tűnhet, de valójában mindössze pár lépést, és ezek során 3 API hívást jelent, és legfeljebb néhány másodpercig tart. 
+
+1. Az aktiválás elején a felhasználó az ügyviteli szoftverben megadja a NAV-tól a regisztráció után a tárhelyére megkapott API Key-t. Az API Key négy blokkból áll, melyek sorrendben: felhasználó azonosító, felhasználó jelszó, aláírókulcs első fele, nonce (egy egyszer használatos kód, amit az aláírókulcs második felére kell beváltani). Az aktiválási folyamat innentől automatikus, nem igényel humán beavatkozást. 
+2. A szoftver API hívással igényel a szervertől egy azonosítási tokent ([API dokumentáció](https://app.swaggerhub.com/apis/NAVGOVHU/m2m_common/1.1#/TokenService/createToken)). A válaszban egy olyan tokent fog kapni, ami csak a nonce beváltására ad jogosultságot. A token igénylést csak az a kliens szoftver tudja elvégezni, amely a felhasználói regisztrációban meg lett adva. Ha a token igénylést másik szoftver kísérli meg, az sikertelen lesz. A token a válaszban nem JWT vagy más ismert formában fog megérkezni a klienshez, hanem egy ún. "phantom token", ami egy átlátszatlan (opaque) token. 
+3. Ennek a phantom tokennek a birtokában a szoftver egy API hívással kezdeményezheti a nonce beváltását ([API dokumentáció](https://app.swaggerhub.com/apis/NAVGOVHU/m2m_common/1.1#/UserregistrationService/redeemNonce)). A szerver válaszában megküld egy aláíró kulcs részletet.
+4. A szoftver ezt a részletet az API Key-ben kapott részlettel összefűzi, és így megképezi az adott felhasználó végleges aláíró kulcsát. Ezt a kulcsot a szoftver úgy kel, hogy tárolja, hogy az ne legyen megismerhető senki számára sem! Az aláíró kulcs kizárólag az API-n való aláírásra használható, az API dokumentációban foglalt módon. A kulcs nem adható ki sem a felhasználónak, sem másnak, és nem küldhető meg sem interfészen sem más csatornán senkinek (a NAV-ot is beleértve). 
+> [!CAUTION]
+> A NAV nem kéri el ezt az aláíró kulcsot soha, sem hibabejelentés, sem más tevékenység vagy ügyintézés során. Az kliens szoftvert tehát úgy kell megtervezni, hogy az aláíró kulcsot egyáltalán ne lehessen kinyerni belőle!
+5. A hozzáférés végleges aktiválásához a kliensnek bizonyítania kell, hogy megfelelően összeállította a felhasználó aláíró kulcsát; ezt egy olyan API hívással teszi meg, melyet aláír az imént képzett kulccsal ([API dokumentáció](https://app.swaggerhub.com/apis/NAVGOVHU/m2m_common/1.1#/UserregistrationService/activateUserRegistration)). Ha a szerver az aláírást sikeresen hitelesíti, akkor az aktiválási folyamat sikeresen lezárul. A szerver ekkor érvényteleníti a nonce-ot (többször ne lehessen beváltani), és az azonosítási tokent is. 
+
+A regisztráció aktiválását biztonsági okokból a regisztrációt követő 72 órán belül el kell végezni. A regisztráció aktiválási folyamat ügyviteli szoftverben való kialakításával kapcsolatos műszaki előírásokat ld.: [Kliensprogram működési elvárások](https://confluence.nav.gov.hu/pages/viewpage.action?pageId=130889235).
