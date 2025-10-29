@@ -8,6 +8,7 @@ A fájltároló szolgáltatás működési elve rendkívül egyszerű:
 1. A feltöltött állomány a szolgáltatásban egy egyedi azonosítót kap, amit a feltöltés válaszüzenetében megkapunk.
 1. A tényleges bizonylat beadáskor így a fájlt magát már nem kell a bizonylathoz csatolnunk, mindössze a visszakapott azonosítót kell az üzenetbe elhelyezni.
 1. A fájl a rá hivatkozó bizonylat beadásakor kerül át a tartós tárba.  
+
 A teljes folyamatot mutatja be a következő ábra:
 
 ![Bizonylathoz csatolt fájlok feltöltése, folyamatábra](https://github.com/nav-gov-hu/M2M/blob/main/docs/wikicontent/folyamatabra.png)
