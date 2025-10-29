@@ -1,5 +1,3 @@
-# M2M kliensprogram regisztráció részletesen
-
 A **kliensprogram regisztrációját** kizárólag **egyéni vállalkozó** vagy **a szoftver fejlesztő cég törvényes képviselője** hajthatja végre.
 
 A kliensprogram regisztrációjának az a célja, hogy az M2M kapcsolatot csak olyan kliensprogrammal lehessen használni, melynek fejlesztője beazonosításra került, és vállalta bizonyos technológiai és működési feltételek teljesítését. Ez a lépés a végfelhasználók, ellenőrizhetetlen forrásból származó szoftverektől való védelmét szolgálja.
