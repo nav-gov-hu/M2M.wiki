@@ -1,5 +1,3 @@
-# Regisztráció aktiválási folyamat
-
 Az alábbi leírás csak áttekintő jellegű, a szolgáltatások részletes leírása a [Swaggerhub](https://app.swaggerhub.com/apis/NAVGOVHU/m2m_common/1.1)-on, illetve a GitHub-on elérhető [dokumentációban ](https://github.com/nav-gov-hu/M2M/tree/main/docs/spec)található.
 
 A következő szekvenciadiagram bemutatja a regisztrációs folyamatot. Ennek az "aktiválási" szakasza az 1.7 lépéssel indul, és a folymaat végéig (1.18) tart.
