@@ -1,5 +1,3 @@
-# Bizonylathoz csatolt fájlok feltöltése
-
 **A bizonylatokhoz csatolandó, jellemzően (de nem feltétlenül) bináris fájlokat (pl. pdf állományok) az M2M fájltároló szolgáltatással, a normál API hívásról elkülönítve kell az M2M szolgáltatásba feltölteni. A csatolt fájlok bizonylat XML-be vagy a bizonylat beküldési API hívásba való közvetlen betöltése nem lehetséges, kizárólag ez a mechanizmus használható! A fájltároló szolgáltatás működése az új bizonylat API esetében is azonos lesz a korábbi működéssel.**
 
 Az alábbi leírás csak áttekintő jellegű, a szolgáltatások részletes leírása a [Swaggerhub](https://app.swaggerhub.com/apis/NAVGOVHU/m2m_common/1.1)-on, illetve a GitHub-on elérhető [dokumentációban ](https://github.com/nav-gov-hu/M2M/tree/main/docs/spec)található.
