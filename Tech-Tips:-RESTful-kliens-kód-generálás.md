@@ -1,10 +1,8 @@
-# Tech Tips: RESTful kliens kód generálás
-
 Az M2M API projekt oldalán publikált OpenAPI interfész leíró fájlokon keresztül igénybe vehetők a Common, Bizonylat és Adózó szolgáltatások.
 
 Ezek az OpenAPI fájlok elérhetőek a [Github](https://github.com/nav-gov-hu/M2M/tree/main/src/REST)-on és a [SwaggerHub](https://app.swaggerhub.com/search?owner=NAVGOVHU)-on egyaránt. (A Bizonylat és Adózó API-k SOAP interfésszel is rendelkeznek)
 
-## Open API alapú kliens kód generálás
+# Open API alapú kliens kód generálás
 Az OpenAPI leíró fájlok segítségével könnyen lehet kliens oldali segédosztályokat, függvényeket generálni, ami felgyorsítja a fejlesztést és validációs alapot ad a request-response adatstruktúráknak.
 
 Ezt a kódgenerálást többféle módon is meg lehet tenni, az egyik legegyszerűbb, ha a SwaggerHub-ról közvetlenül letöltjük a számunkra kényelmes Client SDK-t:
