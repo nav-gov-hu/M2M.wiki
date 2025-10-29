@@ -1,5 +1,3 @@
-# M2M felhasználó regisztráció részletesen
-
 Felhasználói regisztrációt bármely természetes személy és 2025. február 1-től már szervezet is végrehajthat, a NAV Ügyfélportálra bejelentkezett  szervezet képviselőjeként, amennyiben az általa képviselt szervezet profiljából indítja a Felhasználói regisztrációt.
 
 A felhasználói regisztráció az ÜPO kezdő oldalán a További Ügyintézési lehetőségek felületen az M2M regisztráció csempére kattintva kezdeményezhető.
