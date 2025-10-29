@@ -23,7 +23,7 @@ Alaphelyzetben a Korábbi regisztráció tabfül adatai jelennek meg.
 
 Új regisztráció kezdeményezése érdekében az _Új regisztráció_ tabfület kell választani.
 
-A megjelenő felületen először a kliensprogram tulajdonosa által a felhasználó részére átadott kliensprogram azonosítót **(nem a jelszót!)** kell bemásolni a megfelelő mezőbe. Ezen művelet hatására a kliensprogram felhasználásáért felelős adózó adatai automatikusan kitöltésre kerülnek.
+A megjelenő felületen először a kliensprogram tulajdonosa által a felhasználó részére átadott _kliensprogram azonosítót_ **(nem a jelszót!)** kell bemásolni a megfelelő mezőbe. Ezen művelet hatására a kliensprogram felhasználásáért felelős adózó adatai automatikusan kitöltésre kerülnek.
 
 **Kizárólag hivatali kapuval rendelkező szervezet regisztrációjához kapcsolódó információ**: amennyiben a felhasználói regisztrációt hivatali tárhellyel rendelkező szervezet képviselője hajtja végre a szervezet ÜPO profiljából, a Hivatalként regisztrál mezőt be kell pipálni. A megjelenő kitöltendő mezőbe be kell írni a regisztráló szervezet KRID azonosítóját, amelyhez tartozó hivatali tárhelyre fogja megküldeni az M2M csatornán beküldött elektronikus űrlapok tekintetében az elfogadó nyugtákat a NAV. A beírt KRID azonosítóhoz tartozó hivatal adatai automatikusan kitöltésre kerülnek. Fontos, hogy az űrlapbeküldési tranzakció során a regisztrációkor megadott KRID azonosítótól eltérő KRID azonosító is megadható, ebben az esetben erre a hivatali tárhelyre küldi a NAV az elfogadó nyugtákat és nem a regisztrációkor megadott KRID azonosítóhoz tartozó hivatali tárhelyre.
 
