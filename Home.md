@@ -14,7 +14,7 @@ A wiki oldalakat a következő időszakban folyamatosan igyekszünk bővíteni �
 
 # Az ÁNYK kivezetésről
 
-Lakos Labert István, a NAV informatikai elnökhelyettese által az ÁNYK kivezetéséről bemutatott prezentáció a 2025. évi Nemzeti Adókonzultáció konferencián:
+Lakos Lambert István, a NAV informatikai elnökhelyettese által az ÁNYK kivezetéséről bemutatott prezentáció a 2025. évi Nemzeti Adókonzultáció konferencián:
 
 [![PDF letöltése](https://github.com/nav-gov-hu/M2M/blob/main/docs/wikicontent/2025_NAV%20Lakos%20Lambert%20I%20ppt_IEH_1027_cover_s.png)](https://github.com/nav-gov-hu/M2M/blob/main/docs/wikicontent/2025_NAV%20Lakos%20Lambert%20I%20ppt_IEH_1027.pdf)
 
