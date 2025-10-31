@@ -15,6 +15,7 @@ A wiki oldalakat a következő időszakban folyamatosan igyekszünk bővíteni �
 # Az ÁNYK kivezetésről
 
 Lakos Labert István, a NAV informatikai elnökhelyettese által az ÁNYK kivezetéséről bemutatott prezentáció a 2025. évi Nemzeti Adókonzultáció konferencián:
-[![](https://github.com/nav-gov-hu/M2M/blob/main/docs/wikicontent/2025_NAV%20Lakos%20Lambert%20I%20ppt_IEH_1027_cover_s.png)](https://github.com/nav-gov-hu/M2M/blob/main/docs/wikicontent/2025_NAV%20Lakos%20Lambert%20I%20ppt_IEH_1027.pdf)
+
+[![PDF letöltése](https://github.com/nav-gov-hu/M2M/blob/main/docs/wikicontent/2025_NAV%20Lakos%20Lambert%20I%20ppt_IEH_1027_cover_s.png)](https://github.com/nav-gov-hu/M2M/blob/main/docs/wikicontent/2025_NAV%20Lakos%20Lambert%20I%20ppt_IEH_1027.pdf)
 
 Az ÁNYK kivezetés kapcsán végzett M2M fejlesztésekről további információk találhatók az aloldalakon: [ÁNYK kivezetéshez kapcsolódó M2M fejlesztések](https://github.com/nav-gov-hu/M2M/wiki/%C3%81NYK-kivezet%C3%A9shez-kapcsol%C3%B3d%C3%B3-M2M-fejleszt%C3%A9sek).
