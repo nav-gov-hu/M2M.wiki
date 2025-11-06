@@ -39,4 +39,7 @@ A Felhasználói regisztrációt kezdeményező természetes személy vagy szerv
 
 Az API-keyt meg kell adni a felhasználói regisztráció során hivatkozott kliensprogram által nyújtott felhasználói felületen vagy funkcióban. A kliensprogram ezután automatikusan elvégzi az aktiválási folyamatot és ezzel a csatorna a felhasználó számára azonosított, és használható lesz. A regisztráció aktiválására a regisztrációt követően 72 óra áll rendelkezésre.  
 
+> [!CAUTION]
+> A NAV soha nem kéri el Öntől az API key-t, sem ügyintézéskor sem egyéb esetben! Az API key-t ne árulja el senkinek!
+
 **Amennyiben a regisztrációt követően 72 órán belül nem történik meg a regisztráció aktiválása, a regisztráció lejárt aktiválási határidő státuszt kap és a regisztrációs folyamatot meg kell ismételni!**
