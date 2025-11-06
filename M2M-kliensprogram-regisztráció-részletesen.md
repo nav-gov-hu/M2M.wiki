@@ -28,6 +28,9 @@ A regisztráció megtörténtéről és a szükséges jelszavakról a regisztrá
 
 A kliensprogram-jelszó az a titkos kód, amely a NAV M2M-kapcsolatának API-szolgáltatásában egyedileg azonosítja a kliensprogramot. 
 
+> [!CAUTION]
+> A NAV soha nem kéri el a regisztráció után megküldött kliensprogram jelszót, sem ügyintézéskor sem egyéb esetben! A jelszót ne árulja el senkinek! 
+
 **A kliensprogram-jelszó biztonságos kezelése annak a feladata és felelőssége, aki a regisztrációt elvégezte. Azt feltételezzük, hogy a kliensprogram regisztrációt szoftverfejlesztőhöz megfelelő szintű informatikai szaktudással rendelkező személy végzi, akitől elvárható, hogy a jelszó ennek biztonságos kezelését biztosítani legyen képes, illetve a jelszó korrumpálódását vagy annak veszélyét felismerje.**
 
 A kliensprogram-azonosítóra hivatkozhat a felhasználó a felhasználói regisztrációja során.
