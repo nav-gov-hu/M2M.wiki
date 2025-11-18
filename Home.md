@@ -7,6 +7,8 @@
 
 Köszöntünk a NAV M2M fejlesztői wiki oldalon! Ebben a wikiben elsősorban olyan információkat és dokumentációkat adunk közre, melyek ügyviteli szoftverek fejlesztői számára lehetnek hasznosak a NAV M2M API megoldáson keresztüli kommunikáció kialakításában. 
 
+**Translation issues? Read [this article](https://github.com/nav-gov-hu/M2M/wiki/Translation-issues)!**
+
 A wiki-ben kifejezetten nagy hangsúlyt helyezünk az ÁNYK kivezetés kapcsán, az ügyviteli szoftverek hatékony támogatását célzó M2M fejlesztések bemutatására. 
 
 A wiki oldalakat a következő időszakban folyamatosan igyekszünk bővíteni és frissíteni, hogy egyre bővülő, és egyre pontosabb információkat oszthassunk meg az érintett szoftverfejlesztőkkel, támogatva az ÁNYK kivezetésére való felkészülésüket. 
