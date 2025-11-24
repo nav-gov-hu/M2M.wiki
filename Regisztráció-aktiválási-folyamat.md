@@ -1,5 +1,7 @@
 Az alábbi leírás csak áttekintő jellegű, a szolgáltatások részletes leírása a [Swaggerhub](https://app.swaggerhub.com/apis/NAVGOVHU/m2m_common/1.1)-on, illetve a GitHub-on elérhető [dokumentációban ](https://github.com/nav-gov-hu/M2M/tree/main/docs/spec)található.
 
+# Aktiválási folyamat bemutatása
+
 A következő szekvenciadiagram bemutatja a regisztrációs folyamatot. Ennek az "aktiválási" szakasza az 1.7 lépéssel indul, és a folymaat végéig (1.18) tart.
 
 ![alt](https://github.com/nav-gov-hu/M2M/blob/main/docs/wikicontent/regisztracio_aktivalasi_folyamat1.png)
@@ -16,4 +18,7 @@ A regisztráció aktiválása elsőre bonyolult folyamatnak tűnhet, de valójá
 > A NAV nem kéri el ezt az aláíró kulcsot soha, sem hibabejelentés, sem más tevékenység vagy ügyintézés során. Az kliens szoftvert tehát úgy kell megtervezni, hogy az aláíró kulcsot egyáltalán ne lehessen kinyerni belőle!
 5. A hozzáférés végleges aktiválásához a kliensnek bizonyítania kell, hogy megfelelően összeállította a felhasználó aláíró kulcsát; ezt egy olyan API hívással teszi meg, melyet aláír az imént képzett kulccsal ([API dokumentáció](https://app.swaggerhub.com/apis/NAVGOVHU/m2m_common/1.1#/UserregistrationService/activateUserRegistration)). Ha a szerver az aláírást sikeresen hitelesíti, akkor az aktiválási folyamat sikeresen lezárul. A szerver ekkor érvényteleníti a nonce-ot (többször ne lehessen beváltani), és az azonosítási tokent is. 
 
-A regisztráció aktiválását biztonsági okokból a regisztrációt követő 72 órán belül el kell végezni. A regisztráció aktiválási folyamat ügyviteli szoftverben való kialakításával kapcsolatos műszaki előírásokat ld.: [Kliensprogram működési elvárások](https://github.com/nav-gov-hu/M2M/wiki/Kliensprogram-m%C5%B1k%C3%B6d%C3%A9si-elv%C3%A1r%C3%A1sok).
+A regisztráció aktiválását biztonsági okokból a regisztrációt követő 72 órán belül el kell végezni. Ha a regisztráció nem kerül időben aktiválásra, új regisztrációt kell végezni. A regisztráció aktiválási folyamat ügyviteli szoftverben való kialakításával kapcsolatos műszaki előírásokat ld.: [Kliensprogram működési elvárások](https://github.com/nav-gov-hu/M2M/wiki/Kliensprogram-m%C5%B1k%C3%B6d%C3%A9si-elv%C3%A1r%C3%A1sok).
+
+# Tesztrendszeri specialitások
+A tesztkörnyezet speciálisan működik, mivel a nonce beváltás és user aktiválás többször is megcsinálható annak érdekében, hogy a folyamat automatikus szakasza jól tesztelhető legyen. Fontos ugyanakkor, hogy a regisztrációkor ténylegesen kiadott nonce-t kell alkalmazni ennek során, és a sikeres válaszhoz valós és megfelelő aláírást is kell generálni. A tesztrendszeren ennek megfelelően a 72 órás időkorlát sem érvényes. 
