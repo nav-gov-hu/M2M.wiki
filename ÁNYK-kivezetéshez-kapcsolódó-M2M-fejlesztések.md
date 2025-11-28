@@ -24,7 +24,7 @@ Az ÁNYK kivezetés kapcsán címszavakban összefoglalva a következő M2M fejl
 * **Bizonylat szabályrendszer publikálása:** közvetlen gépi felhasználásra alkalmas formában publikáljuk az elkészített bizonylatok ellenőrzését lehetővé tevő szabályrendszert.
   * [Új bizonylat API: XML validáció](https://github.com/nav-gov-hu/M2M/wiki/%C3%9Aj-bizonylat-API:-XML-valid%C3%A1ci%C3%B3)  
 * **Bizonylat megjelenítés támogatása**: olyan információk publikálása, melyek megkönnyítik, hogy az ügyviteli szoftverekben bizonylat megjelenítő/szerkesztő felhasználói felületeket fejlesszenek ki. 
-* **Online bizonylat megjelenítés és validáció:** API hívással inicializálható "ONYA-szerű" webes UI kialakítása annak érdekében, hogy az ügyviteli program kezdeményezhesse bizonylatok megjelenítését, validációját. 
+* **Online bizonylat validáció:** API kialakítása annak érdekében, hogy az ügyviteli program kezdeményezhesse bizonylatok validációját. 
 
 Úgy véljük, az M2M fenti fejlesztéseinek elvégzése segítséget fog nyújtani az ügyviteli szoftverek fejlesztőinek abban, hogy az ÁNYK kiesésével a rendszereik által kezelt folyamatokban keletkező funkcionális réseket áthidalják és egy korszerűbb és praktikusabb, magasabb fokon automatizált megoldást alakíthassanak ki
 
