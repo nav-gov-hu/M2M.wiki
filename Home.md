@@ -1,10 +1,5 @@
 # NAV M2M Fejlesztői Wiki
 
-> [!CAUTION]
-> **2025. november 28-án**, pénteken, **14 óra** és **2025. november 29-én**, szombaton, **12 óra** között **nem lesz elérhető** az **eBEV, az Ügyfélportál, a NAV-Mobil alkalmazás folyószámla-lekérdező modulja és a NAV M2M-szolgáltatás csoportos folyószámla-lekérdező funkciója**, karbantartás miatt.
-> Kérjük, elektronikus ügyintézését a karbantartási időszak figyelembevételével tervezze!
-> Megértésüket és türelmüket köszönjük!
-
 Köszöntünk a NAV M2M fejlesztői wiki oldalon! Ebben a wikiben elsősorban olyan információkat és dokumentációkat adunk közre, melyek ügyviteli szoftverek fejlesztői számára lehetnek hasznosak a NAV M2M API megoldáson keresztüli kommunikáció kialakításában. 
 
 **Translation issues? Read [this article](https://github.com/nav-gov-hu/M2M/wiki/Translation-issues)!**
