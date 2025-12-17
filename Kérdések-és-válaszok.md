@@ -1,7 +1,8 @@
-Ezen az oldalon a felénk feltett azon, M2M-mel kapcsolatos kérdéseket és rájuk adott válaszokat mutatunk be, melyek általános érdeklődésre tarthatnak számot. 
+**Ezen az oldalon a felénk feltett azon, M2M-mel kapcsolatos kérdéseket és rájuk adott válaszokat mutatunk be, melyek általános érdeklődésre tarthatnak számot.**
+
+
+
 ***
-
-
 
 _Létezik olyan kész M2M küldő megoldás, ami a bevallást a megfelelő regisztrációs paraméterek megadása és a küldendő xml betallózása után elküldi?_
 
@@ -9,15 +10,11 @@ Az M2M kifejezetten programozói eszköz, melyhez az ügyviteli programok e cél
 
 ***
 
-
-
 _Hogyan tudok fejlesztő cégként olyan nyomtatványt tesztelni, ami [az ONYÁ-n] nem jelenik meg nálam, például mert speciális (pl. fémkereskedelmi) engedély szükséges a beadásához?_
 
 Az M2M tesztrendszerben bármilyen nyomtatvány beküldése tesztelhető, használatához nem szükséges speciális (pl. fémkereskedelmi vagy egyéb) engedély, így a tesztelést ott az informatikai cégek minden további nélkül elvégezhetik.
 
 ***
-
-
 
 _A SOAP API fog-e külön műveletet biztosítani a csatolmányok fájl tárolóba való feltöltésére, vagy a fájl feltöltésre alkalmas REST API-t (NavM2mCommon/FilestoreUploadService) kell erre használni?_
 
@@ -25,19 +22,15 @@ A SOAP API-n nem kerül fájlfeltöltés művelet kialakításra, mivel úgy lá
 
 ***
 
-
-
 _Ha cégem saját célra fejlesztene olyan alkalmazást, amely a NAV M2M-hez kapcsolódik, a kliens program regisztrációját elvégezhetjük-e, vagy ezt csak szoftverfejlesztő cég végezheti el?_
 
 A kliens program regisztrációja nincs valamilyen konkrét tevékenységi körhöz kötve, azt elvégezheti bármilyen szervezet.
 ***
 
-
 _A teszt rendszerben milyen bizonylatok tölthetők fel?_
 
 A teszt rendszerben ugyanazok a bizonylatok tölthetők fel, mint az éles rendszerben.
 ***
-
 
 _Hogyan tudom a teszt rendszeren tesztelni a felhasználó aktiválási folyamatot? Minden sikeres vagy sikertelen aktiválás után új regisztráció szükséges?_
 
@@ -84,16 +77,18 @@ Bizonyos jogosultságok esetén a nyugták nem a beküldő természetes személy
 ***
 
 _Kik regisztrálhatnak klienst?_
+
 Klienst cég törvényes képviselője regisztrálhat úgy, hogy az ÜPO-ban a cég profiljába lép be. Rajtuk kívül egyéni vállalkozók is regisztrálhatnak.
 ***
 
 _Kik regisztrálhatnak felhasználóként?_
+
 Az M2M 1.0-ban csak magán személyek regisztrálhattak felhasználóként. A 2.0-s verzióban bevezettük a szervezeti regisztrációt, amely biztosítja cégek és hivatalok regisztrációját is.
 ***
 
 _Hol jelenthetem be a hibákat? Hol tehetek fel kérdéseket?_
 
-A tesztkörnyezetre vonatkozóan a GitHub-on a Discussion-ök között várjuk a hibajelzéseket és  a kérdéseket : https://github.com/nav-gov-hu/M2M/discussions
+A tesztkörnyezetre vonatkozóan a GitHub-on a Discussion-ök között várjuk a hibajelzéseket és  a kérdéseket : [Discussions](https://github.com/nav-gov-hu/M2M/discussions)
 
-Az éles rendszerrel kapcsolatosan a NAV portálon keresztül küldhetők bejelentések/kérdések: https://nav.gov.hu/ugyfeliranytu/keressen_minket/levelkuldes?subjectid=92 
+Az éles rendszerrel kapcsolatosan a NAV portálon keresztül küldhetők bejelentések/kérdések: [Levélküldés](https://nav.gov.hu/ugyfeliranytu/keressen_minket/levelkuldes?subjectid=92)
 
