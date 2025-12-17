@@ -3,7 +3,9 @@
 > [!CAUTION]
 > Kérjük vegyék figyelembe, hogy ennek a wiki szócikkek az írásakor a bemutatott megoldások részben tervezési, részben fejlesztési szakaszban járnak, ezért előfordulhat, hogy valami nem pontosan az itt leírtak szerint valósul meg! Természetesen a tervezés és fejlesztés előre haladásával az információkat folyamatosan frissítjük!
 
-# Az új bizonylat API szükségessége
+# Tervezési, felkészülési információk
+
+## Az új bizonylat API szükségessége
 Az ÁNYK kivezetésből következően azon szervezeteknek, akik eddig az ÁNYK-t a folyamataik különböző mértékű automatizálásában használták, várhatóan megnő az igényük arra, hogy legyen lehetséges az ügyviteli rendszereik és a NAV közötti közvetlen gépi kommunikáció, a különböző bizonylatok közvetlen, gép-gép közötti beadása. Erre már ma is van lehetőség a NAV M2M Document szolgáltatáson keresztül;  ugyanakkor jelenleg ezt a szolgáltatást az ügyviteli rendszerek többsége még az ÁNYK-val együtt használják; például az ÁNYK-val "újraszámolt" vagy validált nyomtatványt adják be az M2M Document szolgáltatáson keresztül. 
 
 A NAV felismerte, hogy az ügyviteli szoftverekben megvalósuló, a bizonylat előállításhoz és beadáshoz kapcsolódó folyamatok nagyobb automatizálásának egyik gátja maga az ÁNYK által használt formátum, mivel: 
@@ -19,7 +21,7 @@ Annak érdekében, hogy a fenti hiányosságokat megszűntessük, és az ügyvit
 
 Az új bizonylat API az M2M 4.0 verziójában lesz elérhető, azonban az alábbiakban (és a hivatkozott további oldalakon) már most, a tervezési és fejlesztési szakaszban igyekszünk minél több információt megosztani a várható kialakításról annak érdekében, hogy az ügyviteli szoftverek fejlesztői felkészülhessenek. Az új bizonylat API ugyanazon műszaki keretek között lesz elérhető, mint a jelenlegi M2M API-k, az M2M megoldás új szolgáltatásaként jelenik majd meg. 
 
-# Az új bizonylat API kialakítási elvei
+## Az új bizonylat API kialakítási elvei
 
 Az új bizonylat API a következő tervezési elvek mentén kerül létrehozásra:
 
@@ -48,12 +50,13 @@ Ennek érdekében a következő megvalósítási elveket alkottuk meg:
     * A fenti XSD-nek megfelelő XML állományon lefuttatható Xpath kifejezések, melyekkel egyes mezők, illetve a köztük levő összefüggések ellenőrizhetők, illetve egyes mezők értéke kalkulálható. Lásd: [Új bizonylat API: XML validáció](https://github.com/nav-gov-hu/M2M/wiki/%C3%9Aj-bizonylat-API:-XML-valid%C3%A1ci%C3%B3) oldalon
     * Opcionálisan a fenti XSD-nek megfelelő XML állományon lefuttatható, az Xpath kifejezésekre épülő XSL transzformációk, melyekkel a nyomtatvány egészét érintő összetett ellenőrzések és kalkulációk hajthatók végre.  
 5. API létrehozási elvek:
-    * Minden bizonylat esetében önálló beküldési művelet (SOAP operation, ill. RESTful path) kerül létrehozásra
+    * A bizonylat beküldés egyszerűsített, egy lépéses folyamatban, egy új (RESTful illetve SOAP) műveleten keresztül lesz lehetséges. 
+         * A bizonylatok beadás előtti előzetes ellenőrzésére tehát nem a beadás folyamatában, hanem attól elválasztva lesz lehetőség. 
     * A bizonylat adattartalma a Document API-tól eltérően magában az üzenetben, kerül a NAV-nak átadásra, nem szükséges előzetesen a filestoreUploadService-en ([Swaggerhub link](https://app.swaggerhub.com/apis-docs/NAVGOVHU/m2m_common/1.1#/FilestoreUploadService/addFile)) feltölteni. 
     * A bizonylat tartalmak minden esetben XML formában kerülnek majd átadásra, RESTful esetben előre láthatólag multipart üzenetben
     * A bizonylathoz kapcsolódó csatolmányokat (pl. pdf állományok) fel kell tölteni a filestoreUploadService-en, és az azonosítóik kerülnek az üzenetbe. 
 
-# Felkészülés az új bizonylat API-ra
+## Felkészülés az új bizonylat API-ra
 Annak érdekében, hogy az új bizonylat API megjelenésekor annak alkalmazására már minél jobban fel legyen készülve, az ügyviteli szoftverek fejlesztői számára a következő előkészületeket javasoljuk mindenképpen:
 
 1. A kliensprogram regisztráció elvégzése a NAV Ügyfélportálon 
@@ -67,12 +70,16 @@ Annak érdekében, hogy az új bizonylat API megjelenésekor annak alkalmazásá
 
 A fentiek mellett célszerű lehet valamely már elérhető művelet (adózó 1.0-ban, vagy document 1.2-ben) legalább teszt szintű megvalósítása. 
 
-# Az új bizonylat API működésbe helyezésének várható időpontja
+## Az új bizonylat API működésbe helyezésének várható időpontja
 Az új bizonylat API tesztrendszeri működése 2026. II. negyedév végén várható.
 
 Az új bizonylat API éles rendszeri működése 2026. III. negyedév során várható. 
 
 A pontos dátumokról jelzést fogunk kiadni.  
 
-# A Document API nem kerül megszűntetésre
+## A Document API nem kerül megszűntetésre
 Az új bizonylat API megjelenésével a Document API nem kerül automatikusan megszűntetésre, tehát akik kifejlesztették annak használatát, azok továbbra is meg tudják ezt tenni. Azonban a jövőben az új bizonylat API-ra való áttérést javasoljuk, mivel a Document API már nem kerül továbbfejlesztésre, illetve a jövőben megjelenő nyomtatványok elsősorban az új API-n lesznek támogatottak. A Document API megszűnéséről később, a használati adatok fényében dönthetünk majd, és erről időben tájékoztatást fogunk adni.
+
+# Megvalósítási információk
+
+2025/12/17-én publikálásra került az új bizonylat API egyes műveleteinek előzetes API specifikációja. A publikált API nem végleges munkaközi verzió, azonban szándékunk szerint a közzétett műveletekre vonatkozóan már nagyon közel áll a végleges verzióhoz. A publikált API leírók csak tesztrendszeri végpontot tartalmaznak, de szerveroldali működés még nincs implementálva, a végpont meghívásakor "Not implemented" jellegű üzenettel válaszol.  
