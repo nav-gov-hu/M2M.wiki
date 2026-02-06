@@ -32,7 +32,12 @@ Az alábbiakban az M2M kliensprogramok fejlesztését, kialakítását támogat�
 # Kódminták
 Az M2M kliensprogram megvalósítást segítő mintakódok kerülnek itt közzétételre. 
 
-Coming soon...
+A [Tech Tips: Regisztráció aktiválás és token kezelés](https://github.com/nav-gov-hu/M2M/wiki/Tech-Tips:-Regisztr%C3%A1ci%C3%B3-aktiv%C3%A1l%C3%A1s-%C3%A9s-token-kezel%C3%A9s) wiki oldalon került bemutatásra az első kódminta, amivel a frissen regisztrált felhasználó tudja aktiválni az M2M használatát.
+
+Ehhez a forráskód felkerült a Github /sample mappába.
+
+
+További kódmintákat is publikálunk hamarosan...
 
 # Coding Tutorial
 Az M2M kliensprogram egyes funkcióigoz / megoldásaihoz kapcsolódó kódolási segédletek, videós formában. 
