@@ -19,8 +19,8 @@ szócikk olvasását.
 
 **Forráskód**: [link](https://github.com/nav-gov-hu/M2M/tree/main/sample/java-client-sample)
 
-# Lépések:
-## **SwaggerHub [Common interface](https://app.swaggerhub.com/apis/NAVGOVHU/m2m_common) Java Client SDK [letöltése](https://github.com/nav-gov-hu/M2M/wiki/Tech-Tips:-RESTful-kliens-k%C3%B3d-gener%C3%A1l%C3%A1s)**
+**Lépések:**
+# **SwaggerHub [Common interface](https://app.swaggerhub.com/apis/NAVGOVHU/m2m_common) Java Client SDK [letöltése](https://github.com/nav-gov-hu/M2M/wiki/Tech-Tips:-RESTful-kliens-k%C3%B3d-gener%C3%A1l%C3%A1s)**
 
 ![alt](https://github.com/nav-gov-hu/M2M/blob/main/docs/wikicontent/SwaggerHub%20Common%20interface%20Java%20Client%20SDK%20let%C3%B6lt%C3%A9se.png)
 
@@ -28,13 +28,13 @@ Ez az interfész tartalmazza az M2M API alapvető funkcióit, mint pl a token k�
 
 Az itt letöltött állomány egy előrecsomagolt komplett projekt arra, hogy az API szolgáltatásait könnyedén meg lehessen hívni Spring keretrendszer alól.
 
-## **Zip fájl kicsomagolása**
+# **Zip fájl kicsomagolása**
 
 ![alt](https://github.com/nav-gov-hu/M2M/blob/main/docs/wikicontent/Zip%20f%C3%A1jl%20kicsomagol%C3%A1sa.png)
 
 Tömörítsük ki a letöltött állományt egy tetszőleges helyre.
 
-## Maven build futtatása
+# Maven build futtatása
 
 ![alt](https://github.com/nav-gov-hu/M2M/blob/main/docs/wikicontent/Maven%20build%20futtat%C3%A1sa.png)
 
@@ -46,7 +46,7 @@ Ez a létrejött jar állományokat elhelyezte a lokális maven repository-nkba 
 
 Ez kompletten tartalmazza az API híváshoz szükséges minden alapvető funkcionalitást.
 
-## Új projekt generálása
+# Új projekt generálása
 
 Hozzunk létre egy új alap Spring projektet az alábbi [linken](https://start.spring.io/).
 
@@ -54,7 +54,7 @@ Hozzunk létre egy új alap Spring projektet az alábbi [linken](https://start.s
 
 Ez fogja használni a korábban letöltött common api client-et.
 
-## Multi modul projekt létrehozása
+# Multi modul projekt létrehozása
 
 Hozzunk létre egy új projektet, ami több modult is tartalmaz, jelen esetben a common api client-et és az azt használó m2m client-et.
 
@@ -66,7 +66,7 @@ Az így létrejövő projekten futtassuk újra az _mvn install_ parancsot és az
 
 ![alt](https://github.com/nav-gov-hu/M2M/blob/main/docs/wikicontent/Multi%20modul%20projekt%20l%C3%A9trehoz%C3%A1sa_2.png)
 
-## Common api dependency hozzáadása
+# Common api dependency hozzáadása
 
 Az új m2m-client projekthez adjuk hozzá a common api-t, mint új függőség:
 
@@ -81,13 +81,13 @@ Az új m2m-client projekthez adjuk hozzá a common api-t, mint új függőség:
 
 Ezután felhasználhatóak lesznek a common api funkciói az új projektben.
 
-## ApiConfig fájl létrehozása
+# ApiConfig fájl létrehozása
 
 Hozzuk létre az alábbi Configuration osztályt és vegyünk fel 2 új Bean-t, amiken keresztül fel tudjuk használni a későbbi service-ben a 2 API-t.
 
 ![alt](https://github.com/nav-gov-hu/M2M/blob/main/docs/wikicontent/ApiConfig%20f%C3%A1jl%20l%C3%A9trehoz%C3%A1sa.png)
 
-## Certificate beállítása
+# Certificate beállítása
 
 A https kommunikáció miatt szükséges egy keystore létrehozása a megbízhatónak tartott tanúsítványok számára.
 
@@ -105,7 +105,7 @@ Ezt a legegyszerűbben a Main class-ban lehet megtenni a lenti módon:
 
 ![alt](https://github.com/nav-gov-hu/M2M/blob/main/docs/wikicontent/Certificate%20be%C3%A1ll%C3%ADt%C3%A1sa_2.png)
 
-## User paraméterek beolvasása
+# User paraméterek beolvasása
 
 Hozzunk létre egy új properties fájlt, amiben a tesztkörnyezet regisztrációkor kapott adatokat rögzítjük.
 
@@ -115,7 +115,7 @@ Ezeket az értékeket fogjuk használni a token kérésnél és az aláírás ge
 
 ![alt](https://github.com/nav-gov-hu/M2M/blob/main/docs/wikicontent/User%20param%C3%A9terek%20beolvas%C3%A1sa_2.png)
 
-## Bejelentkezés meghívása
+# Bejelentkezés meghívása
 
 A bejelentkezés folyamaton keresztül egy access token-t kap vissza a hívó kliens, ezzel tudja hitelesíteni magát a további API hívások során.
 
@@ -137,7 +137,7 @@ Utána hozzuk létre a login metódust:
 
 ![alt](https://github.com/nav-gov-hu/M2M/blob/main/docs/wikicontent/Bejelentkez%C3%A9s%20megh%C3%ADv%C3%A1sa.png)
 
-## Első futtatás és eredmény
+# Első futtatás és eredmény
 
 A megírt service futtatását a Main class-ba fogjuk integrálni, így minden futtatáskor egyszer fog lefutni.
 
@@ -170,7 +170,7 @@ Ha minden jól ment, akkor az alábbi eredményt kell, hogy kapjuk:
 
 ![alt](https://github.com/nav-gov-hu/M2M/blob/main/docs/wikicontent/Els%C5%91%20futtat%C3%A1s%20%C3%A9s%20eredm%C3%A9ny.png)
 
-## Nonce beváltása
+# Nonce beváltása
 
 A felhasználó aktiválás első lépése a nonce (egyszer használatos kód) beváltás, aminek eredményeként visszakapjuk az aláírókulcs második felét.
 
@@ -187,7 +187,7 @@ Az eredményt kilogoljuk és lementjük az aláírókulcs második felét egy os
 ![alt](https://github.com/nav-gov-hu/M2M/blob/main/docs/wikicontent/Nonce%20bev%C3%A1lt%C3%A1sa.png)
 
 
-## Aláírás generálás
+# Aláírás generálás
 
 A felhasználó aktiválás következő lépésében szükséges lesz az első aláírás generálásra, ezért létrehozunk erre egy külön függvényt, amit majd a későbbi API hívásoknál is újra fogunk használni.
 
@@ -201,7 +201,7 @@ Ezt a String-et utána hasheljük, base64 kódoljuk és nagybetűsítjük.
 
 ![alt](https://github.com/nav-gov-hu/M2M/blob/main/docs/wikicontent/Al%C3%A1%C3%ADr%C3%A1s%20gener%C3%A1l%C3%A1s.png)
 
-## Felhasználó aktiválás meghívása
+# Felhasználó aktiválás meghívása
 
 Az activateUserRegistration művelet meghívásakor a request payload csak magát az aláírást tartalmazza, ha ez helyes, akkor a válaszban egy megerősítő választ kapunk az aktiválásról.
 
@@ -213,13 +213,13 @@ Tesztkörnyezeten ezzel ellentétben továbbra is meghívható a nonce beváltá
 
 ![alt](https://github.com/nav-gov-hu/M2M/blob/main/docs/wikicontent/Felhaszn%C3%A1l%C3%B3%20aktiv%C3%A1l%C3%A1s%20megh%C3%ADv%C3%A1sa.png)
 
-## Futtatás és eredmény
+# Futtatás és eredmény
 
 Egy újabb futtatás után az alábbi eredményt kell, hogy kapjuk:
 
 ![alt](https://github.com/nav-gov-hu/M2M/blob/main/docs/wikicontent/Futtat%C3%A1s%20%C3%A9s%20eredm%C3%A9ny.png)
 
-## +1 Titkosított adattárolás
+# +1 Titkosított adattárolás
 Az előző lépésekben nem lett kifejtve, de feltűnhetett, hogy a nonce beváltáskor visszakapott eredmény titkosítva került lementésre.
 
 Ezt minden felhasználói paraméter mentése esetén szükséges megtenni, de a demo alkalmazás könnyű használata érdekében csak ez az egy érték került titkosításra.
@@ -254,7 +254,7 @@ encrypt.output-type=base64
 
 Ezek után egyszerűen tudjuk injektálni a  PooledPBEStringEncryptor Bean-t a Service-ünkbe és az encrypt() - decrypt() függvényekkel egyszerűen tudjuk elvégezni az adattikosítást és visszafejtést.
 
-## Felelősségkorlátozás:
+# Felelősségkorlátozás:
 
 * Jelen fejlesztési útmutató egy probléma lehetséges megoldását mutatja be az azt elkészítő fejlesztő nézőpontja szerint, és nem terjednek ki minden lehetséges megoldásra, nem mutatnak be minden lehetséges álláspontot.
 * A bemutatott technikák és eszközök alkalmazása, követése nem kötelező, és nem feltétele a NAV M2M interfészek használatának.
