@@ -92,7 +92,7 @@ Ehhez kerültek publikálásra az XPATH állományok, amik ellenőrzendő mezőn
 <Path>/Q{https://soap.api.nav.gov.hu/definitions/model/2.0/PEI/NAV_PMT25/v0.1}Doc_NAV_PMT25[1]/Q{}Form_NAV_PMT25[1]/Chain_header/FieldGroup_120325/Field_0HXXXXB002A</Path>
 ```
 
-Annak érdekében, hogy a hibalista.xsd könnyen előállítható legyen ezért készült egy univerzálisan használható XSL transzformáció, ami a nyomtatvány XPATH állománya alapján előállítja a kész hibalista xml-t.
+Annak érdekében, hogy a hibalista.xml könnyen előállítható legyen ezért készült egy univerzálisan használható XSL transzformáció, ami a nyomtatvány XPATH állománya alapján előállítja a kész hibalista xml-t.
 
 A korábbi xml generálás lépésnél az XSD to JAVA generálásnál látszott, hogy a hibalista.xsd alapján is le lett generálva JAVA osztály, így ezalapján fel tudjuk dolgozni az elkészült állományt és a hibalistától függően meg tudjuk állapítani, hogy tartalmaz-e hibát.
 
