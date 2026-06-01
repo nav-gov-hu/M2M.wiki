@@ -94,22 +94,14 @@ A meta:metaType attribútumnak az XSD feldolgozásra vagy validálásra alapért
 
 A meta séma állomány metalálható az alábbi konkrét példa XSD állománynál letölthet zip csomagban.
 
-# Konkrét bizonylat XSD példa
+# Bizonylat állományok letöltése
 
-Az alábbiakban egy példát mutatunk be, amely a **B400E** nyomtatványból készült.
+Az egyes nyomtatványok külön Github repository-ban fogják publikálni a szerkezetet meghatározó XSD és a bizonylatok szabályrendszerét leíró XPATH állományokat.
 
 > [!CAUTION]
-> Az alább letölthető XSD séma nem tekinthető véglegesnek vagy késznek! A sémák jelenleg fejlesztés alatt állnak. Az alábbi példa a jelenlegi aktuális ismereteink alapján készült, de még sok minden változhat a sémák végleges verziójának elkészítéséig! A letölthető állomány csak a jobb megértést és a fejlesztők felkészülését szolgálja, nem specifikáció!
+> Kérjük vegyék figyelembe, hogy ezeknek az állományoknak a feltöltése még folyamatban van.
 
-A séma ezen munkaközi állapotát azért tesszük itt mégis közzé, hogy az ügyviteli szoftverek fejlesztőinek segítséget nyújtson abban, hogy mire kell készülniük. Bár nincs arra nincs garancia, hogy a B400E nyomtatvány sémája pont így fog kinézni, de arra lehet számítani, hogy a végleges sémák a bemutatotthoz hasonló felépítésűek lesznek.
-
-Fontos az is, hogy ez a séma által alkalmazott névtér definíciók sem véglegesek, és - bár a példa több helyen is a https://soap.api.nav.gov.hu/ alá tartozó névtereket alkalmaz - nem csak soap interfészen, hanem RESTful interfészen is beadható lesz. 
-
-A séma XML editorban való megnyitása esetén jól megfigyelhető, hogy a meta séma hogyan írja le a konkrét séma alapvető szerkezetét. 
-
-A példa séma fájl letölthető a következő hivatkozásról: [NAV_B400E_6_0_20251017.zip](https://github.com/nav-gov-hu/M2M/blob/main/docs/wikicontent/NAV_B400E_6_0_20251017.zip)
-
-A példa zip fájl tartalma: B400E nyomtatványt leíró minta XSD állomány, az XSD állomány által használt további XSD állományok.
+A séma fájlok letölthetőek az alábbi Github oldalról: [link](https://github.com/orgs/nav-gov-hu-templates/repositories)
 
 # Az XSD és az ONYA nyomtatványkép közötti megfeleltetés
 
