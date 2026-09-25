@@ -86,6 +86,18 @@ _Kik regisztrálhatnak felhasználóként?_
 Az M2M 1.0-ban csak magán személyek regisztrálhattak felhasználóként. A 2.0-s verzióban bevezettük a szervezeti regisztrációt, amely biztosítja cégek és hivatalok regisztrációját is.
 ***
 
+_Hányszor kell regisztrálni könyvelőként?_
+
+Könyvelő magánszemélyként elég-e egy egyszeri regisztrációt elvégezni, és akkor az összes általam képviselt cégnél fogok tudni bevallásokat beküldeni, illetve adatokat lekérdezni, vagy minden egyes meghatalmazó cégemnél egyesével kell a képviselőknek elindítani az M2M regisztrációt?
+
+Ha a megfelelő UJEGYKE meghatalmazások be vannak állítva, akkor elég egyszer regisztrálni.
+***
+
+_Lehetséges egy klienshez több saját felhasználót létrehozni?_
+
+Igen, gond nélkül lehet több felhasználó regisztrációt létrehozni ugyanahhoz a klienshez, csak különböző megnevezéseket kell adni nekik.
+***
+
 _Hol jelenthetem be a hibákat? Hol tehetek fel kérdéseket?_
 
 A tesztkörnyezetre vonatkozóan a GitHub-on a Discussion-ök között várjuk a hibajelzéseket és  a kérdéseket : [Discussions](https://github.com/nav-gov-hu/M2M/discussions)
