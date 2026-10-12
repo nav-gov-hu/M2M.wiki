@@ -98,7 +98,7 @@ _Lehetséges egy klienshez több saját felhasználót létrehozni?_
 Igen, gond nélkül lehet több felhasználó regisztrációt létrehozni ugyanahhoz a klienshez, csak különböző megnevezéseket kell adni nekik.
 ***
 
-_Hogyan érdemes a könyvelőirodáknak regisztrálnia M2M-re?_
+# _Hogyan érdemes a könyvelőirodáknak regisztrálnia M2M-re?_
 
 Ha csak a könyvelőiroda és ügyfele között van meghatalmazás az adóügyekben eljárni, akkor csak a szervezeti regisztrációval működik a bizonylat beküldés. Ilyenkor az M2M API kulcsot meg kell osztani és minden egyes beküldésért a szervezet törvényes képviselője felel.
 Ha van a könyvelőiroda és könyvelő alkalmazott között a 15-ös jogcímen képviseleti jog is megadva, akkor a könyvelő magánszemélyként tud M2M regisztrálni és így közvetlenül ő felel a beküldésekért.
