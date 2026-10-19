@@ -100,8 +100,7 @@ Igen, gond nélkül lehet több felhasználó regisztrációt létrehozni ugyana
 
 # _Hogyan érdemes a könyvelőirodáknak regisztrálnia M2M-re?_
 
-Ha csak a könyvelőiroda és ügyfele között van meghatalmazás az adóügyekben eljárni, akkor csak a szervezeti regisztrációval működik a bizonylat beküldés. Ilyenkor az M2M API kulcsot meg kell osztani és minden egyes beküldésért a szervezet törvényes képviselője felel.
-Ha van a könyvelőiroda és könyvelő alkalmazott között a 15-ös jogcímen képviseleti jog is megadva, akkor a könyvelő magánszemélyként tud M2M regisztrálni és így közvetlenül ő felel a beküldésekért.
+A könyvelőirodák esetében érdemes a törvényes képviselőnek a könyvelőiroda (szervezeti) profiljából elvégezni az M2M regisztrációt (API kulcs igénylést). A NAV az M2M regisztrációt követően az M2M felhasználót, azaz a könyvelőirodát azonosítja az API-kulcs alapján, így nincs szükség annak alkalmazottakkal történő megosztására. Az API-kulccsal hitelesített M2M kapcsolat közvetlen összeköttetést biztosít a könyvelőiroda ügyviteli szoftvere és a NAV szervere között. Ebben az esetben csak a képviselt és a képviselő szervezet között fennálló képviseleti kapcsolat ellenőrzésére kerül sor, tehát a könyvelő iroda regisztrációját követően a képviselő szervezet valamennyi, a NAV-hoz bejelentett meghatalmazással képviselt ügyfele vonatkozásában jogosult és képes lesz űrlapokat beküldeni. A beküldött adatokért és az adatlekérdezésekért a könyvelőiroda törvényes képviselője felel.
 ***
 
 # _Hol jelenthetem be a hibákat? Hol tehetek fel kérdéseket?_
